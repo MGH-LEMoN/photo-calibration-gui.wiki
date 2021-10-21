@@ -2,7 +2,7 @@ Welcome to the photo-calibration-gui wiki!
 
 This page contains all the information relevant to the Photo GUIs
 
-All the projects (images, scans) are located at /cluster/vive
+All the projects (images, scans) are located at /cluster/vive/
 
 ## Description of Projects
 * UW Photos (AD)
