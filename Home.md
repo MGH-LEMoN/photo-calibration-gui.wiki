@@ -18,19 +18,20 @@ Python Environment:
 NOTE: If you source freesurfer, use `fspython` instead of `python` wherever appropriate.
 
 ### Project Structure:
-<img width="241" alt="image" src="https://user-images.githubusercontent.com/9400767/234727074-955df3f0-69ac-44a0-9502-7afbafabedf6.png">
+![image](https://user-images.githubusercontent.com/9400767/235320447-ed22d56b-6d73-4b86-b07b-6e37e156801c.png)
  
 
 ### Directory Structure:
-<img width="123" alt="image" src="https://user-images.githubusercontent.com/9400767/234727137-f81d03cc-1059-45b7-a8a0-7259d6d4e1c6.png">
+![image](https://user-images.githubusercontent.com/9400767/235320418-eb44ffff-bbd2-4ad5-aabb-c8a00add893c.png)
 
 * `Makefile` - Contains recipes to run various GUIs
-* `misc` - This directory contains python scripts for the old GUIs (that can be safely ignored) and a segmentation script for binary masking.
+* `misc` - Contains miscellaneous scripts written for the project
+* 'old_gui' - This directory contains Python scripts for the old GUIs (that can be safely ignored) and a segmentation script for binary masking.
 * `README.md`
 * `requirements.txt` - Project requirements
 * `resources` - This directory contains the horizontal and vertical ruler
-* `scripts` - This directory contains `func_{fs_command}.py` files that drive each of the aforementioned freesurfer commands.
+* `scripts` - This directory contains `func_{fs_command}.py` files that drive each of the aforementioned Freesurfer commands.
 
 If you want to run each of these functions, you can either:
 1.	Run them in debug mode (in an IDE), or
-2.	You can invoke the corresponding target in the Makefile. For example: run `make fiducials_calibration` from the commandline.
+2.	You can invoke the corresponding target in the Makefile. For example: run `make fiducials_calibration` from the command line.
