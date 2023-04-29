@@ -1,4 +1,6 @@
 [Github Project link](https://github.com/MGH-LEMoN/photo-calibration-gui)
+
+Path on calico: `/space/calico/1/users/Harsha/photo-calibration-gui`
  
 This project contains code to support 4 GUIs/freesurfer commands.	
 1.	`fiducials_calibration`
@@ -6,9 +8,11 @@ This project contains code to support 4 GUIs/freesurfer commands.
 3.	`retrospective_correction`
 4.	`connected_components`
 
-NOTE: For more information on how to use these GUIs, please refer to [freesurfer wiki](https://surfer.nmr.mgh.harvard.edu/fswiki/PhotoTools)
+_**NOTE 01**_: For more information on how to use these GUIs, please refer to [freesurfer wiki](https://surfer.nmr.mgh.harvard.edu/fswiki/PhotoTools)
 
-Path on calico: `/space/calico/1/users/Harsha/photo-calibration-gui`
+_**NOTE 02 (important)**_: Before running this project, please add the project directory to the PYTHONPATH environment variable as follows:
+
+`export PYTHONPATH=/path/to/project/directory`
 
 Python Environment:
 * Option 1. Build your own using the [requirements](https://github.com/MGH-LEMoN/photo-calibration-gui/blob/main/requirements.txt) file.
